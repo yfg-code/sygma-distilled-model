@@ -1,0 +1,21 @@
+# Core ML and data science
+torch>=1.13.0
+scikit-learn>=1.0.0
+pandas>=1.5.0
+numpy>=1.21.0
+
+# Chemistry
+rdkit>=2022.03.1
+sygma>=1.1.0
+
+# Utilities
+tqdm>=4.64.0
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# Model architectures
+transformers>=4.21.0
+torch-geometric>=2.1.0
+
+# Evaluation
+tensorboard>=2.10.0
